@@ -1,0 +1,445 @@
+API_URL,Frontend_URL,Accessible,API_Slug,API_Type,Status_Code,Has_Content,Content_Length,Status
+https://webadmin.pmc.gov.in/api/basic-page/human-resource-management-system?lang=en,https://www.pmc.gov.in/en/b/human-resource-management-system,Yes,human-resource-management-system,basic-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/contact-numbers-officials-electrical-department?lang=en,https://www.pmc.gov.in/en/b/emergency-contact-numbers,Yes,contact-numbers-officials-electrical-department,basic-page,200,Yes,35830,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pmc-office?lang=en,https://www.pmc.gov.in/en/b/pmc-office,Yes,pmc-office,basic-page,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/plastic-waste?lang=en,https://www.pmc.gov.in/en/b/plastic-waste,Yes,plastic-waste,basic-page,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/e-waste-collection?lang=en,https://www.pmc.gov.in/en/b/e-waste-collection,Yes,e-waste-collection,basic-page,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/garden-waste?lang=en,https://www.pmc.gov.in/en/b/garden-waste,Yes,garden-waste,basic-page,200,Yes,35700,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/construction-n-demolition-waste?lang=en,https://www.pmc.gov.in/en/b/construction-n-demolition-waste,Yes,construction-n-demolition-waste,basic-page,200,Yes,35890,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/types-application-forms?lang=en,https://www.pmc.gov.in/en/b/types-application-forms,Yes,types-application-forms,basic-page,200,Yes,35810,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pmc-certificate-guidelines?lang=en,https://www.pmc.gov.in/en/b/pmc-certificate-guidelines,Yes,pmc-certificate-guidelines,basic-page,200,Yes,35840,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/mobile-app-policy?lang=en,https://www.pmc.gov.in/en/b/mobile-app-policy,Yes,mobile-app-policy,basic-page,200,Yes,35750,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/mobile-app-policy?lang=en,https://www.pmc.gov.in/en/b/mobile-app-policy,Yes,mobile-app-policy,basic-page,200,Yes,35750,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/yewalewadi-merged-21-12-2012?lang=en,,No,yewalewadi-merged-21-12-2012,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/balbharati-paud-phata-link-road?lang=en,,No,balbharati-paud-phata-link-road,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/gis-tree-census-project?lang=en,,No,gis-tree-census-project,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/grading-listed-buildings?lang=en,,No,grading-listed-buildings,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/parmm-project?lang=en,,No,parmm-project,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/chief-engineer-projects?lang=en,,No,chief-engineer-projects,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/faq-riverfront-development-project?lang=en,,No,faq-riverfront-development-project,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/other-departments-vehicles?lang=en,,No,other-departments-vehicles,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/public-information-officers?lang=en,,No,public-information-officers,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pune-climate-action-plan?lang=en,,No,pune-climate-action-plan,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/eye-bank?lang=en,,No,eye-bank,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/journey-pune-fire-brigade?lang=en,,No,journey-pune-fire-brigade,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/fire-brigade-information?lang=en,,No,fire-brigade-information,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/cultural-center-booking-0?lang=en,,No,cultural-center-booking-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/closed-circuit-television-system-cctv?lang=en,,No,closed-circuit-television-system-cctv,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/events?lang=en,,No,events,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/fire-and-rescue-vehicle?lang=en,,No,fire-and-rescue-vehicle,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/riverfront?lang=en,,No,riverfront,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/machinery-permit?lang=en,,No,machinery-permit,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/complaints-grievance?lang=en,,No,complaints-grievance,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/city-census-awards?lang=en,,No,city-census-awards,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/city-census-population?lang=en,,No,city-census-population,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/staffing-pattern-and-classification-services?lang=en,,No,staffing-pattern-and-classification-services,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/staffing-pattern-and-classification-services?lang=en,,No,staffing-pattern-and-classification-services,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/solar-tax-benefits?lang=en,,No,solar-tax-benefits,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/asset-distribution-regulations?lang=en,,No,asset-distribution-regulations,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/list-cemeteries?lang=en,,No,list-cemeteries,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pune-24x7-water-supply?lang=en,,No,pune-24x7-water-supply,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/green-rating-system?lang=en,,No,green-rating-system,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/desludging-operators-list-pmc-and-empanelled-agencies?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,desludging-operators-list-pmc-and-empanelled-agencies,basic-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/services-cultural-department?lang=en,,No,services-cultural-department,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/drainage-status-sewerage-maintenance?lang=en,,No,drainage-status-sewerage-maintenance,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/vocational-training-centres?lang=en,,No,vocational-training-centres,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/required-documents-application-tree-authority?lang=en,https://www.pmc.gov.in/en/b/required-documents-permission,Yes,required-documents-application-tree-authority,basic-page,200,Yes,35870,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/fire-incidence-statistics?lang=en,,No,fire-incidence-statistics,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/defense-air-force-noc?lang=en,,No,defense-air-force-noc,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/ev-readiness-plan-city?lang=en,,No,ev-readiness-plan-city,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/it-awards?lang=en,,No,it-awards,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tree-cutting-permission?lang=en,https://www.pmc.gov.in/en/b/tree-cutting-permission,Yes,tree-cutting-permission,basic-page,200,Yes,35810,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/evs-economically-cheaper?lang=en,,No,evs-economically-cheaper,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/national-immunization-schedule?lang=en,,No,national-immunization-schedule,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/investor?lang=en,,No,investor,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/key-rules-safety-and-precaution?lang=en,https://www.pmc.gov.in/en/b/precaution-and-guidelines,Yes,key-rules-safety-and-precaution,basic-page,200,Yes,36002,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/various-service-charges?lang=en,,No,various-service-charges,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tree-authority-members?lang=en,,No,tree-authority-members,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/frequently-asked-questions?lang=en,,No,frequently-asked-questions,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/compounded-structures?lang=en,,No,compounded-structures,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tdr-generation-info?lang=en,,No,tdr-generation-info,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/website-policy?lang=en,,No,website-policy,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/amrit-mahotsav-competition-winning-logo?lang=en,,No,amrit-mahotsav-competition-winning-logo,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/about-pune-municipal-corporation?lang=en,https://www.pmc.gov.in/en/b/about-pune-municipal-corporation,Yes,about-pune-municipal-corporation,basic-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/sre-officers?lang=en,,No,sre-officers,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/emergency-contact-numbers?lang=en,https://www.pmc.gov.in/en/b/emergency-contact-numbers,Yes,emergency-contact-numbers,basic-page,200,Yes,35830,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/garden-rules?lang=en,https://www.pmc.gov.in/en/b/garden-rules,Yes,garden-rules,basic-page,200,Yes,35700,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/required-documents-permission?lang=en,https://www.pmc.gov.in/en/b/required-documents-permission,Yes,required-documents-permission,basic-page,200,Yes,35870,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/43rd-fruits-flowers-and-vegetable-exhibition-pune-municipal-corporation-0?lang=en,https://www.pmc.gov.in/en/b/about-pune-municipal-corporation,Yes,43rd-fruits-flowers-and-vegetable-exhibition-pune-municipal-corporation-0,basic-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pune-municipal-corporations-75th-anniversary-online-logo-design-competition-0?lang=en,https://www.pmc.gov.in/en/b/pune-municipal-corporations-e-cart-pilot-initiative-begins,Yes,pune-municipal-corporations-75th-anniversary-online-logo-design-competition-0,basic-page,200,Yes,36160,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/fines-and-charges-details?lang=en,https://www.pmc.gov.in/en/b/fines-and-charges-details,Yes,fines-and-charges-details,basic-page,200,Yes,35830,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/safe-walking-plans?lang=en,https://www.pmc.gov.in/en/b/safe-walking-plans,Yes,safe-walking-plans,basic-page,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/school-list?lang=en,https://www.pmc.gov.in/en/b/school-list,Yes,school-list,basic-page,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/project-activities?lang=en,https://www.pmc.gov.in/en/b/project-activities,Yes,project-activities,basic-page,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/current-status?lang=en,https://www.pmc.gov.in/en/b/current-status,Yes,current-status,basic-page,200,Yes,35720,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/road-development-and-maintenance?lang=en,https://www.pmc.gov.in/en/b/road-development-and-maintenance,Yes,road-development-and-maintenance,basic-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/acts-and-regulations?lang=en,https://www.pmc.gov.in/en/b/acts-and-regulations,Yes,acts-and-regulations,basic-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/awards-accountant?lang=en,https://www.pmc.gov.in/en/b/awards-accountant,Yes,awards-accountant,basic-page,200,Yes,35750,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/bharat-ratna-dr-babasaheb-ambedkar-student-hostel?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi,Yes,bharat-ratna-dr-babasaheb-ambedkar-student-hostel,basic-page,200,Yes,36340,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/ambulance?lang=en,https://www.pmc.gov.in/en/b/ambulance,Yes,ambulance,basic-page,200,Yes,35670,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/vehicles-solid-waste-management?lang=en,https://www.pmc.gov.in/en/b/special-workshop-solid-waste-management-department-food-waste-reduction,Yes,vehicles-solid-waste-management,basic-page,200,Yes,36290,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pune-city-page?lang=en,,No,pune-city-page,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/heritage-management-departments-operations?lang=en,,No,heritage-management-departments-operations,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/blood-bank?lang=en,https://www.pmc.gov.in/en/b/blood-bank,Yes,blood-bank,basic-page,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/hoarding-rules?lang=en,,No,hoarding-rules,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/drainage-vehicles?lang=en,,No,drainage-vehicles,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/roles-and-responsibility?lang=en,,No,roles-and-responsibility,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/terms-and-conditions?lang=en,,No,terms-and-conditions,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/merged-23-villages-3062021?lang=en,,No,merged-23-villages-3062021,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/theater-renovation?lang=en,,No,theater-renovation,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/fire-safety-audit-laws-and-regulations?lang=en,https://www.pmc.gov.in/en/b/acts-and-regulations,Yes,fire-safety-audit-laws-and-regulations,basic-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pre-conception-and-pre-natal-diagnostic-techniques?lang=en,,No,pre-conception-and-pre-natal-diagnostic-techniques,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tuberculosis-department-0?lang=en,,No,tuberculosis-department-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/health-department-sub?lang=en,,No,health-department-sub,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/veterinary-department-0?lang=en,,No,veterinary-department-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/vector-borne-disease-control-0?lang=en,,No,vector-borne-disease-control-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pre-conception-and-pre-natal-diagnostic-techniques?lang=en,,No,pre-conception-and-pre-natal-diagnostic-techniques,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/secondary-and-technical-education-school-list?lang=en,https://www.pmc.gov.in/en/b/school-list,Yes,secondary-and-technical-education-school-list,basic-page,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/precaution-and-guidelines?lang=en,https://www.pmc.gov.in/en/b/precaution-and-guidelines,Yes,precaution-and-guidelines,basic-page,200,Yes,36002,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/veterinary-department-0?lang=en,,No,veterinary-department-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/vector-borne-disease-control-0?lang=en,,No,vector-borne-disease-control-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pmc-open-data?lang=en,,No,pmc-open-data,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tuberculosis-department-0?lang=en,,No,tuberculosis-department-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/information-about-rang-yatra-app?lang=en,,No,information-about-rang-yatra-app,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tp-scheme?lang=en,,No,tp-scheme,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/100-resilient-cities-100rc?lang=en,,No,100-resilient-cities-100rc,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pune-attractions?lang=en,,No,pune-attractions,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/census-awards?lang=en,,No,census-awards,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/drainage-connection?lang=en,,No,drainage-connection,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/public-parking-policy-2016?lang=en,,No,public-parking-policy-2016,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pmc-operational-parkings?lang=en,,No,pmc-operational-parkings,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/all-garden-list?lang=en,,No,all-garden-list,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/public-transportation?lang=en,,No,public-transportation,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/eco-friendly-crematoriums?lang=en,,No,eco-friendly-crematoriums,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tree-protection-acts-rules-legal-notifications?lang=en,,No,tree-protection-acts-rules-legal-notifications,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/slum-eradication-and-rehabilitation-department?lang=en,,No,slum-eradication-and-rehabilitation-department,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/list-agencies-providing-options-source-processing-waste?lang=en,,No,list-agencies-providing-options-source-processing-waste,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/key-initiatives-drainage-mechanization?lang=en,,No,key-initiatives-drainage-mechanization,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pmc-care-0?lang=en,,No,pmc-care-0,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/financial-statement?lang=en,,No,financial-statement,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/old-pmc-limit?lang=en,,No,old-pmc-limit,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/preservation-conservation-and-ongoing-projects?lang=en,,No,preservation-conservation-and-ongoing-projects,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/essential-Details-for-Key-Citizen-Services?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,essential-Details-for-Key-Citizen-Services,basic-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/grade-lists?lang=en,,No,grade-lists,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/heritage-yatra-competitions?lang=en,https://www.pmc.gov.in/en/b/heritage-yatra-2025-celebration-punes-cultural-legacy,Yes,heritage-yatra-competitions,basic-page,200,Yes,36110,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/women-empowerment-centres?lang=en,,No,women-empowerment-centres,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/water-distribution?lang=en,,No,water-distribution,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/model-schools?lang=en,,No,model-schools,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tdr-generation-old?lang=en,,No,tdr-generation-old,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/water-purification-plants?lang=en,,No,water-purification-plants,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tree-authority-officers?lang=en,,No,tree-authority-officers,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/road_map?lang=en,,No,road_map,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/e-office?lang=en,,No,e-office,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/local-body-tax-sub-sections?lang=en,,No,local-body-tax-sub-sections,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/license-inspector?lang=en,,No,license-inspector,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/other-dp-plan?lang=en,,No,other-dp-plan,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/precaution-and-guidelines?lang=en,https://www.pmc.gov.in/en/b/precaution-and-guidelines,Yes,precaution-and-guidelines,basic-page,200,Yes,36002,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/current-status-dams-pune-region-2025?lang=en,https://www.pmc.gov.in/en/b/current-status,Yes,current-status-dams-pune-region-2025,basic-page,200,Yes,35720,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/100-day-action-plan?lang=en,,No,100-day-action-plan,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/csr?lang=en,,No,csr,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pune-darshan-ac-bus?lang=en,,No,pune-darshan-ac-bus,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/organizational-structure?lang=en,,No,organizational-structure,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/RGAe-L?lang=en,,No,RGAe-L,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/covid-19?lang=en,,No,covid-19,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/merged-23-villages-11-09-1997?lang=en,,No,merged-23-villages-11-09-1997,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/tree-dockets?lang=en,,No,tree-dockets,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/swachh-survekshan-2025-deep-cleaning-drive?lang=en,https://www.pmc.gov.in/en/b/pune-shines-swachh-survekshan-2024-rankings,Yes,swachh-survekshan-2025-deep-cleaning-drive,basic-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/educational-schemes?lang=en,,No,educational-schemes,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/modifications-in-dp?lang=en,,No,modifications-in-dp,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/panddharichi-wari?lang=en,,No,panddharichi-wari,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/investor-relations?lang=en,,No,investor-relations,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/maharashtra-right-service-act?lang=en,https://www.pmc.gov.in/en/b/maharashtra-right-service-act,Yes,maharashtra-right-service-act,basic-page,200,Yes,35870,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/dp-plan?lang=en,,No,dp-plan,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/press_note?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,press_note,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/page?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,page,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/projects_initiatives?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,projects_initiatives,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/press_note?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,press_note,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bhama-ashked-project?lang=en,https://www.pmc.gov.in/en/b/bhama-ashked-project,Yes,bhama-ashked-project,project-initiative-detail-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi,Yes,bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi,project-initiative-detail-page,200,Yes,36340,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,Yes,bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,project-initiative-detail-page,200,Yes,36180,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/central-fire-station-lohia-nagar-bhavani-peth?lang=en,https://www.pmc.gov.in/en/b/central-fire-station-lohia-nagar-bhavani-peth,Yes,central-fire-station-lohia-nagar-bhavani-peth,project-initiative-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/central-fire-station-lohia-nagar-bhavani-peth?lang=en,https://www.pmc.gov.in/en/b/central-fire-station-lohia-nagar-bhavani-peth,Yes,central-fire-station-lohia-nagar-bhavani-peth,project-initiative-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/city-library-building-ghole-road?lang=en,https://www.pmc.gov.in/en/b/city-library-building-ghole-road,Yes,city-library-building-ghole-road,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/deendayal-upadhyay-e-learning-school-bibwewadi?lang=en,https://www.pmc.gov.in/en/b/deendayal-upadhyay-e-learning-school-bibwewadi,Yes,deendayal-upadhyay-e-learning-school-bibwewadi,project-initiative-detail-page,200,Yes,36040,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/dhanakwadi-sports-ground-and-sports-complex?lang=en,https://www.pmc.gov.in/en/b/dhanakwadi-sports-ground-and-sports-complex,Yes,dhanakwadi-sports-ground-and-sports-complex,project-initiative-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/disaster-management-cell-pune-municipal-corporation-main-building?lang=en,https://www.pmc.gov.in/en/b/disaster-management-cell-pune-municipal-corporation-main-building,Yes,disaster-management-cell-pune-municipal-corporation-main-building,project-initiative-detail-page,200,Yes,36230,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/dugad-hospital-bibwewadi?lang=en,,No,dugad-hospital-bibwewadi,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/eco-friendly-crematorium?lang=en,,No,eco-friendly-crematorium,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/e-learning-school-s-no-22-kharadi?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,Yes,e-learning-school-s-no-22-kharadi,project-initiative-detail-page,200,Yes,36180,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/dhanakwadi-sports-ground-and-sports-complex?lang=en,https://www.pmc.gov.in/en/b/dhanakwadi-sports-ground-and-sports-complex,Yes,dhanakwadi-sports-ground-and-sports-complex,project-initiative-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/disaster-management-cell-pune-municipal-corporation-main-building?lang=en,https://www.pmc.gov.in/en/b/disaster-management-cell-pune-municipal-corporation-main-building,Yes,disaster-management-cell-pune-municipal-corporation-main-building,project-initiative-detail-page,200,Yes,36230,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/water-purification-parvati?lang=en,,No,water-purification-parvati,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/widening-tarkareshwar-bridge-and-development-t-junction-yerwada?lang=en,https://www.pmc.gov.in/en/b/road-development-and-maintenance,Yes,widening-tarkareshwar-bridge-and-development-t-junction-yerwada,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada?lang=en,,No,proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/recruitment?&page_no=1&limit=20&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/recruitment,Yes,recruitment,listing-api,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/reports_and_dpr?&page_no=1&limit=200&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/reports_and_dpr,Yes,reports_and_dpr,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/pmc_officer?&page_no=undefined&limit=1&sort_by=undefined&status=undefined&lang=en,,No,pmc_officer,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/projects_initiatives?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,projects_initiatives,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/circular?&page_no=1&limit=300&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/circular,Yes,circular,listing-api,200,Yes,35660,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/authorised_hoardings?&page_no=1&limit=15&sort_by=&status=&lang=en,,No,authorised_hoardings,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/awards_recognition?&page_no=1&limit=8&sort_by=&status=&lang=en,,No,awards_recognition,ward,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/citizen_charter?&page_no=1&limit=50&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/citizen_charter,Yes,citizen_charter,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/committee_decisions?&page_no=1&limit=100&sort_by=&status=&lang=en&vocabulary=name_of_the_committee,https://www.pmc.gov.in/en/b/committee_decisions,Yes,committee_decisions,listing-api,200,Yes,35770,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/crematoriums?&page_no=1&limit=100&sort_by=&status=&lang=en&vocabulary=ward,,No,crematoriums,ward,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/fire_brigade_stations?&page_no=1&limit=50&sort_by=&status=&lang=en,https://www.pmc.gov.in/en/b/fire_brigade_stations,Yes,fire_brigade_stations,listing-api,200,Yes,35790,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/pune-okayama-japanese-style-friendship-garden?lang=en,https://www.pmc.gov.in/en/b/pune-okayama-japanese-style-friendship-garden,Yes,pune-okayama-japanese-style-friendship-garden,garden-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/saras-baug?lang=en,https://www.pmc.gov.in/en/b/saras-baug,Yes,saras-baug,garden-detail-page,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/peshwe-engery-adventure-park?lang=en,https://www.pmc.gov.in/en/b/peshwe-engery-adventure-park,Yes,peshwe-engery-adventure-park,garden-detail-page,200,Yes,35860,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/chhatrapati-sambhaji-park?lang=en,https://www.pmc.gov.in/en/b/chhatrapati-sambhaji-park,Yes,chhatrapati-sambhaji-park,garden-detail-page,200,Yes,35830,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-yashwantrao-chavan-garden-seven-wonder-theme-park?lang=en,https://www.pmc.gov.in/en/b/late-yashwantrao-chavan-garden-seven-wonder-theme-park,Yes,late-yashwantrao-chavan-garden-seven-wonder-theme-park,garden-detail-page,200,Yes,36120,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/kamala-nehru-park-garden?lang=en,https://www.pmc.gov.in/en/b/kamala-nehru-park-garden,Yes,kamala-nehru-park-garden,garden-detail-page,200,Yes,35820,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/lumbini-garden?lang=en,https://www.pmc.gov.in/en/b/lumbini-garden,Yes,lumbini-garden,garden-detail-page,200,Yes,35720,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/senior-citizens-nana-nani-park?lang=en,https://www.pmc.gov.in/en/b/senior-citizens-nana-nani-park,Yes,senior-citizens-nana-nani-park,garden-detail-page,200,Yes,35880,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden?lang=en,https://www.pmc.gov.in/en/b/late-sanjay-mahadeo-nimhan-gram-sanskruti-garden,Yes,late-sanjay-mahadeo-nimhan-gram-sanskruti-garden,garden-detail-page,200,Yes,36060,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/rajmata-jijau-garden-0?lang=en,https://www.pmc.gov.in/en/b/rajmata-jijau-garden-0,Yes,rajmata-jijau-garden-0,garden-detail-page,200,Yes,35800,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/martyrs-memorial-garden?lang=en,https://www.pmc.gov.in/en/b/martyrs-memorial-garden,Yes,martyrs-memorial-garden,garden-detail-page,200,Yes,35810,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/shaheed-major-pradeep-tathawade-garden-0?lang=en,https://www.pmc.gov.in/en/b/shaheed-major-pradeep-tathawade-garden-0,Yes,shaheed-major-pradeep-tathawade-garden-0,garden-detail-page,200,Yes,35980,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/mughal-garden?lang=en,https://www.pmc.gov.in/en/b/mughal-garden,Yes,mughal-garden,garden-detail-page,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/raje-chhatrapati-shivaji-maharaj-garden?lang=en,https://www.pmc.gov.in/en/b/raje-chhatrapati-shivaji-maharaj-garden,Yes,raje-chhatrapati-shivaji-maharaj-garden,garden-detail-page,200,Yes,35970,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/matoshree-ramai-bhimrao-ambedkar-garden?lang=en,https://www.pmc.gov.in/en/b/matoshree-ramai-bhimrao-ambedkar-garden,Yes,matoshree-ramai-bhimrao-ambedkar-garden,garden-detail-page,200,Yes,35970,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/hirvai-garden?lang=en,https://www.pmc.gov.in/en/b/hirvai-garden,Yes,hirvai-garden,garden-detail-page,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/chhatrapati-shahu-maharaj-bird-sanctuary-0?lang=en,https://www.pmc.gov.in/en/b/chhatrapati-shahu-maharaj-bird-sanctuary-0,Yes,chhatrapati-shahu-maharaj-bird-sanctuary-0,garden-detail-page,200,Yes,36000,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/chittaranjan-vatika-garden?lang=en,https://www.pmc.gov.in/en/b/chittaranjan-vatika-garden,Yes,chittaranjan-vatika-garden,garden-detail-page,200,Yes,35840,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-jayantrao-tilak-rose-garden?lang=en,https://www.pmc.gov.in/en/b/late-jayantrao-tilak-rose-garden,Yes,late-jayantrao-tilak-rose-garden,garden-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-gangubai-dhumal-balodyan-0?lang=en,https://www.pmc.gov.in/en/b/late-gangubai-dhumal-balodyan-0,Yes,late-gangubai-dhumal-balodyan-0,garden-detail-page,200,Yes,35890,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/lakaki-lake?lang=en,https://www.pmc.gov.in/en/b/lakaki-lake,Yes,lakaki-lake,garden-detail-page,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-mayor-bharatji-sawantpam-garden?lang=en,https://www.pmc.gov.in/en/b/late-mayor-bharatji-sawantpam-garden,Yes,late-mayor-bharatji-sawantpam-garden,garden-detail-page,200,Yes,35940,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/uddan-bio-diversity-park?lang=en,https://www.pmc.gov.in/en/b/uddan-bio-diversity-park,Yes,uddan-bio-diversity-park,garden-detail-page,200,Yes,35820,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/gool-poonawala-garden?lang=en,https://www.pmc.gov.in/en/b/gool-poonawala-garden,Yes,gool-poonawala-garden,garden-detail-page,200,Yes,35790,Mapped
+https://webadmin.pmc.gov.in/api/garden-detail-page/late-kakasaheb-gadgil-garden?lang=en,https://www.pmc.gov.in/en/b/late-kakasaheb-gadgil-garden,Yes,late-kakasaheb-gadgil-garden,garden-detail-page,200,Yes,35860,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/current-status-dams-pune-region-2025?lang=en,https://www.pmc.gov.in/en/b/current-status,Yes,current-status-dams-pune-region-2025,basic-page,200,Yes,35720,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/budget-2025-2026?lang=en,,No,budget-2025-2026,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/swachh-survekshan-2025-deep-cleaning-drive?lang=en,https://www.pmc.gov.in/en/b/pune-shines-swachh-survekshan-2024-rankings,Yes,swachh-survekshan-2025-deep-cleaning-drive,basic-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/csr?lang=en,,No,csr,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/mmc_act?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/mmc_act,Yes,mmc_act,listing-api,200,Yes,35650,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/pune-shines-swachh-survekshan-2024-rankings?lang=en,https://www.pmc.gov.in/en/b/pune-shines-swachh-survekshan-2024-rankings,Yes,pune-shines-swachh-survekshan-2024-rankings,news-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/launch-road-adoption-scheme-held-successfully?lang=en,https://www.pmc.gov.in/en/b/launch-road-adoption-scheme-held-successfully,Yes,launch-road-adoption-scheme-held-successfully,news-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/special-workshop-solid-waste-management-department-food-waste-reduction?lang=en,https://www.pmc.gov.in/en/b/special-workshop-solid-waste-management-department-food-waste-reduction,Yes,special-workshop-solid-waste-management-department-food-waste-reduction,news-detail-page,200,Yes,36290,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/deep-clean-drive?lang=en,https://www.pmc.gov.in/en/b/deep-clean-drive,Yes,deep-clean-drive,news-detail-page,200,Yes,35740,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,news-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/international-biodiversity-day-online-quiz?lang=en,https://www.pmc.gov.in/en/b/international-biodiversity-day-online-quiz,Yes,international-biodiversity-day-online-quiz,news-detail-page,200,Yes,36000,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/reduce-pollution-make-life-beautiful?lang=en,https://www.pmc.gov.in/en/b/reduce-pollution-make-life-beautiful,Yes,reduce-pollution-make-life-beautiful,news-detail-page,200,Yes,35940,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/plastic-free-pune-cleanliness-drive?lang=en,https://www.pmc.gov.in/en/b/plastic-free-pune-cleanliness-drive,Yes,plastic-free-pune-cleanliness-drive,news-detail-page,200,Yes,35930,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/pune-municipal-corporations-e-cart-pilot-initiative-begins?lang=en,https://www.pmc.gov.in/en/b/pune-municipal-corporations-e-cart-pilot-initiative-begins,Yes,pune-municipal-corporations-e-cart-pilot-initiative-begins,news-detail-page,200,Yes,36160,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/heritage-yatra-2025-celebration-punes-cultural-legacy?lang=en,https://www.pmc.gov.in/en/b/heritage-yatra-2025-celebration-punes-cultural-legacy,Yes,heritage-yatra-2025-celebration-punes-cultural-legacy,news-detail-page,200,Yes,36110,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/pmcs-iwms-wins-second-prize-rajiv-gandhi-administrative-mobility-competition-2023-24?lang=en,https://www.pmc.gov.in/en/b/pmcs-iwms-wins-second-prize-rajiv-gandhi-administrative-mobility-competition-2023-24,Yes,pmcs-iwms-wins-second-prize-rajiv-gandhi-administrative-mobility-competition-2023-24,news-detail-page,200,Yes,36420,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/world-tuberculosis-day?lang=en,https://www.pmc.gov.in/en/b/world-tuberculosis-day,Yes,world-tuberculosis-day,news-detail-page,200,Yes,35800,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/vaccination-campaign?lang=en,https://www.pmc.gov.in/en/b/vaccination-campaign,Yes,vaccination-campaign,news-detail-page,200,Yes,35780,Mapped
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=Taxation%20and%20Tax%20Collection%20Department&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=Taxation%20and%20Tax%20Collection%20Department&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=Taxation%20and%20Tax%20Collection%20Department&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/garden_docket?&page_no=1&limit=10000&sort_by=undefined&status=undefined&lang=en&vocabulary=department,,No,garden_docket,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/mmc_act?&page_no=1&limit=100&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/mmc_act,Yes,mmc_act,listing-api,200,Yes,35650,Mapped
+https://webadmin.pmc.gov.in/api/budgets?order=desc&lang=en,,No,,budgets,,No,0,No Match
+https://webadmin.pmc.gov.in/api/election-page/election-2022?lang=en,,No,election-2022,election-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/recruitment?&page_no=1&limit=20&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/recruitment,Yes,recruitment,listing-api,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/crematoriums?&page_no=1&limit=12&sort_by=&status=&lang=en&vocabulary=ward,,No,crematoriums,ward,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/pmc-services-citizen?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,pmc-services-citizen,menu-data,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/pmc-garbage-collection?lang=en,,No,pmc-garbage-collection,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/garden-waste?lang=en,https://www.pmc.gov.in/en/b/garden-waste,Yes,garden-waste,basic-page,200,Yes,35700,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/construction-n-demolition-waste?lang=en,https://www.pmc.gov.in/en/b/construction-n-demolition-waste,Yes,construction-n-demolition-waste,basic-page,200,Yes,35890,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/bal-gandharva-ranga-mandir?lang=en,https://www.pmc.gov.in/en/b/bal-gandharva-ranga-mandir,Yes,bal-gandharva-ranga-mandir,theaters-detail-page,200,Yes,35840,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/lokshahir-annabhau-sathe-smarak?lang=en,https://www.pmc.gov.in/en/b/lokshahir-annabhau-sathe-smarak,Yes,lokshahir-annabhau-sathe-smarak,theaters-detail-page,200,Yes,35890,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/yashwantrao-chavan-natyagruha?lang=en,https://www.pmc.gov.in/en/b/yashwantrao-chavan-natyagruha,Yes,yashwantrao-chavan-natyagruha,theaters-detail-page,200,Yes,35870,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/ganesh-kala-krida-manch?lang=en,https://www.pmc.gov.in/en/b/ganesh-kala-krida-manch,Yes,ganesh-kala-krida-manch,theaters-detail-page,200,Yes,35810,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/mahatma-phule-sanskrutik-bhavan?lang=en,https://www.pmc.gov.in/en/b/mahatma-phule-sanskrutik-bhavan,Yes,mahatma-phule-sanskrutik-bhavan,theaters-detail-page,200,Yes,35890,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/maulana-abul-kalam-azad-smarak?lang=en,https://www.pmc.gov.in/en/b/maulana-abul-kalam-azad-smarak,Yes,maulana-abul-kalam-azad-smarak,theaters-detail-page,200,Yes,35880,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/pandit-bhimsen-joshi-kaladalan-sahakarnagar?lang=en,https://www.pmc.gov.in/en/b/pandit-bhimsen-joshi-kaladalan-sahakarnagar,Yes,pandit-bhimsen-joshi-kaladalan-sahakarnagar,theaters-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/dnyanjyoti-savitribai-phule-sanskritik-bhavan?lang=en,https://www.pmc.gov.in/en/b/dnyanjyoti-savitribai-phule-sanskritik-bhavan,Yes,dnyanjyoti-savitribai-phule-sanskritik-bhavan,theaters-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/hon-hindu-hruday-samrat-balasaheb-thackeray-cartoonist-art-gallery?lang=en,https://www.pmc.gov.in/en/b/hon-hindu-hruday-samrat-balasaheb-thackeray-cartoonist-art-gallery,Yes,hon-hindu-hruday-samrat-balasaheb-thackeray-cartoonist-art-gallery,theaters-detail-page,200,Yes,36240,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/sahityasamrat-vijay-tendulkar-natyagruha?lang=en,https://www.pmc.gov.in/en/b/sahityasamrat-vijay-tendulkar-natyagruha,Yes,sahityasamrat-vijay-tendulkar-natyagruha,theaters-detail-page,200,Yes,35980,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/dr-babasaheb-ambedkar-sanskrutik-bhavan?lang=en,https://www.pmc.gov.in/en/b/dr-babasaheb-ambedkar-sanskrutik-bhavan,Yes,dr-babasaheb-ambedkar-sanskrutik-bhavan,theaters-detail-page,200,Yes,35970,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/pt-jawaharlal-nehru-sanskritik-bhavan-and-art-gallery?lang=en,https://www.pmc.gov.in/en/b/pt-jawaharlal-nehru-sanskritik-bhavan-and-art-gallery,Yes,pt-jawaharlal-nehru-sanskritik-bhavan-and-art-gallery,theaters-detail-page,200,Yes,36110,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/sahitya-ratna-lokshahir-annabhau-sathe-cultural-arts-temple-yerawada?lang=en,https://www.pmc.gov.in/en/b/sahitya-ratna-lokshahir-annabhau-sathe-cultural-arts-temple-yerawada,Yes,sahitya-ratna-lokshahir-annabhau-sathe-cultural-arts-temple-yerawada,theaters-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/vitthal-tupe-patil-auditorium-hadapsar?lang=en,https://www.pmc.gov.in/en/b/vitthal-tupe-patil-auditorium-hadapsar,Yes,vitthal-tupe-patil-auditorium-hadapsar,theaters-detail-page,200,Yes,35960,Mapped
+https://webadmin.pmc.gov.in/api/theaters-detail-page/pandit-bhimsen-joshi-kaladalan-aundh?lang=en,https://www.pmc.gov.in/en/b/pandit-bhimsen-joshi-kaladalan-aundh,Yes,pandit-bhimsen-joshi-kaladalan-aundh,theaters-detail-page,200,Yes,35940,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/public-transportation?lang=en,,No,public-transportation,basic-page,,No,0,No Match
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=Taxation%20and%20Tax%20Collection%20Department&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/100-resilient-cities-100rc-1?lang=en,,No,100-resilient-cities-100rc-1,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/pmc-services-citizen?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,pmc-services-citizen,menu-data,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/citizen-services?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,citizen-services,project-initiative-detail-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/communicable-disease-control?lang=en,,No,communicable-disease-control,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/cultural-programs?lang=en,,No,cultural-programs,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/financial-initiatives-0?lang=en,,No,financial-initiatives-0,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-brigade-museum?lang=en,,No,fire-brigade-museum,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-safe-buildings?lang=en,,No,fire-safe-buildings,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-safe-schools?lang=en,,No,fire-safe-schools,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-safety-adults?lang=en,,No,fire-safety-adults,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-safety-children?lang=en,,No,fire-safety-children,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/grant-purchase-sports-material?lang=en,,No,grant-purchase-sports-material,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/handball-stadium?lang=en,,No,handball-stadium,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/heatstroke-causes-precautions-and-guidelines?lang=en,https://www.pmc.gov.in/en/b/precaution-and-guidelines,Yes,heatstroke-causes-precautions-and-guidelines,project-initiative-detail-page,200,Yes,36002,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/international-skating-ring-viman-nagar?lang=en,,No,international-skating-ring-viman-nagar,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/pmc-services-citizen?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,pmc-services-citizen,menu-data,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/late-baburao-sanas-ground?lang=en,,No,late-baburao-sanas-ground,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/late-general-arunkumar-vaidya-stadium?lang=en,,No,late-general-arunkumar-vaidya-stadium,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/late-vustad-balbhim-mokate-swimming-pool-kothrud?lang=en,,No,late-vustad-balbhim-mokate-swimming-pool-kothrud,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/legal-activities-0?lang=en,,No,legal-activities-0,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/lpg-safety?lang=en,,No,lpg-safety,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/mock-drills-and-evacuation?lang=en,,No,mock-drills-and-evacuation,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/office-administration?lang=en,,No,office-administration,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/pmc-care-portal?lang=en,,No,pmc-care-portal,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/rewards-and-recognition-0?lang=en,,No,rewards-and-recognition-0,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/special-events-women-0?lang=en,,No,special-events-women-0,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/special-initiatives-students-pune-municipal-corporation-run-secondary-schools?lang=en,https://www.pmc.gov.in/en/b/about-pune-municipal-corporation,Yes,special-initiatives-students-pune-municipal-corporation-run-secondary-schools,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/swarajyarakshak-chhatrapati-sambhaji-maharaj-sports-complex-karve-nagar?lang=en,https://www.pmc.gov.in/en/b/dhanakwadi-sports-ground-and-sports-complex,Yes,swarajyarakshak-chhatrapati-sambhaji-maharaj-sports-complex-karve-nagar,project-initiative-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/tree-replacement-plantation-initiative?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,tree-replacement-plantation-initiative,project-initiative-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/urban-poor-health-scheme-0?lang=en,,No,urban-poor-health-scheme-0,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/womens-gymnasium-baner?lang=en,,No,womens-gymnasium-baner,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/emergency-contact-numbers?lang=,https://www.pmc.gov.in/en/b/emergency-contact-numbers,Yes,emergency-contact-numbers,basic-page,200,Yes,35830,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/about-pune-municipal-corporation?lang=en,https://www.pmc.gov.in/en/b/about-pune-municipal-corporation,Yes,about-pune-municipal-corporation,basic-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/info/department?department=chief%20engineer%20project&lang=en,,No,department,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bhama-ashked-project?lang=en,https://www.pmc.gov.in/en/b/bhama-ashked-project,Yes,bhama-ashked-project,project-initiative-detail-page,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi,Yes,bharat-ratna-atal-bihari-vajpayee-medical-college-hospital-hostel-sangamwadi,project-initiative-detail-page,200,Yes,36340,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,Yes,bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,project-initiative-detail-page,200,Yes,36180,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/central-fire-station-lohia-nagar-bhavani-peth?lang=en,https://www.pmc.gov.in/en/b/central-fire-station-lohia-nagar-bhavani-peth,Yes,central-fire-station-lohia-nagar-bhavani-peth,project-initiative-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/city-library-building-ghole-road?lang=en,https://www.pmc.gov.in/en/b/city-library-building-ghole-road,Yes,city-library-building-ghole-road,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/deendayal-upadhyay-e-learning-school-bibwewadi?lang=en,https://www.pmc.gov.in/en/b/deendayal-upadhyay-e-learning-school-bibwewadi,Yes,deendayal-upadhyay-e-learning-school-bibwewadi,project-initiative-detail-page,200,Yes,36040,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/dhanakwadi-sports-ground-and-sports-complex?lang=en,https://www.pmc.gov.in/en/b/dhanakwadi-sports-ground-and-sports-complex,Yes,dhanakwadi-sports-ground-and-sports-complex,project-initiative-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/disaster-management-cell-pune-municipal-corporation-main-building?lang=en,https://www.pmc.gov.in/en/b/disaster-management-cell-pune-municipal-corporation-main-building,Yes,disaster-management-cell-pune-municipal-corporation-main-building,project-initiative-detail-page,200,Yes,36230,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/dugad-hospital-bibwewadi?lang=en,,No,dugad-hospital-bibwewadi,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/eco-friendly-crematorium?lang=en,,No,eco-friendly-crematorium,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/e-learning-school-s-no-22-kharadi?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,Yes,e-learning-school-s-no-22-kharadi,project-initiative-detail-page,200,Yes,36180,Mapped
+https://www.pmc.gov.in/_next/data/20VYjpUoXxe0T-efxO9Pl/en/project/electric-vehicle-charging-station.json?dept=chief-engineer-project,,No,,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/fire-station-kothrud-sno-771?lang=en,https://www.pmc.gov.in/en/b/central-fire-station-lohia-nagar-bhavani-peth,Yes,fire-station-kothrud-sno-771,project-initiative-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/flyover-and-grade-separator-project-shastrinagar-chowk-yerwada?lang=en,,No,flyover-and-grade-separator-project-shastrinagar-chowk-yerwada,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/flyover-and-grade-separator-project-vishrantwadi-junction?lang=en,,No,flyover-and-grade-separator-project-vishrantwadi-junction,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/flyover-project-sinhagad-road-rajaram-bridge-fun-time-theatre?lang=en,,No,flyover-project-sinhagad-road-rajaram-bridge-fun-time-theatre,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/garden-illumination?lang=en,,No,garden-illumination,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/g-d-madgulkar-memorial-kothrud?lang=en,,No,g-d-madgulkar-memorial-kothrud,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/ghorpadi-railway-overpass-project?lang=en,,No,ghorpadi-railway-overpass-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/heritage-illumination?lang=en,,No,heritage-illumination,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/homi-bhabha-hospital-shivajinagar?lang=en,,No,homi-bhabha-hospital-shivajinagar,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/kalyani-nagar-bridge-expansion-project?lang=en,,No,kalyani-nagar-bridge-expansion-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/khadakwasla-dam-project?lang=en,,No,khadakwasla-dam-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/koregaon-park-railway-overpass-project?lang=en,,No,koregaon-park-railway-overpass-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/bhavan?lang=en,,No,bhavan,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/building-development?lang=en,,No,building-development,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/census?lang=en,,No,census,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/pmc-services-citizen?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,pmc-services-citizen,menu-data,200,Yes,35780,Mapped
+https://webadmin.pmc.gov.in/api/menu-data/media-updates?lang=en,,No,media-updates,menu-data,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/contact-us?lang=en,https://www.pmc.gov.in/en/b/contact-us,Yes,contact-us,menu-data,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/info/department?department=Census&lang=en,,No,department,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/sidebar_promotional_banner?limit=4&lang=en,,No,sidebar_promotional_banner,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=census&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/department_useful_links?page_no=1&limit=100&order=asc&lang=en&slug=building-development&vocabulary=department,,No,department_useful_links,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/census?lang=en,,No,census,basic-page,,No,0,No Match
+https://www.pmc.gov.in/_next/data/20VYjpUoXxe0T-efxO9Pl/en/about-pune.json,,No,,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pune-city-page?lang=en,,No,pune-city-page,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/setting/settings-page?lang=en,,No,settings-page,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/menu-data/corporation?lang=en,,No,corporation,menu-data,,No,0,No Match
+https://webadmin.pmc.gov.in/api/tab_data/tabs?lang=en,,No,tabs,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/get_data/daily_updates?lang=en,,No,daily_updates,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/punekar_data/pmc_for_punekar?lang=en,,No,pmc_for_punekar,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/other-websites/our_other_websites?lang=en,,No,our_other_websites,other,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/department_useful_links?page_no=1&limit=100&order=asc&lang=en&slug=building-development&vocabulary=department,,No,department_useful_links,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/news?&page_no=1&limit=12&sort_by=undefined&status=&lang=en&order=desc,https://www.pmc.gov.in/en/b/news,Yes,news,listing-api,200,Yes,35620,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/news?&page_no=2&limit=12&sort_by=undefined&status=&lang=en&order=desc,https://www.pmc.gov.in/en/b/news,Yes,news,listing-api,200,Yes,35620,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/blood-bank?lang=en,https://www.pmc.gov.in/en/b/blood-bank,Yes,blood-bank,basic-page,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/vibgyor-students-witness-fire-brigade-demo-kondhwa-khurd-fire-station?lang=en,https://www.pmc.gov.in/en/b/central-fire-station-lohia-nagar-bhavani-peth,Yes,vibgyor-students-witness-fire-brigade-demo-kondhwa-khurd-fire-station,news-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/ganesh-festival-2025-pre-festival-planning-meeting-held?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,ganesh-festival-2025-pre-festival-planning-meeting-held,news-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/ganesh-festival-2025-pre-festival-planning-meeting-held?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,ganesh-festival-2025-pre-festival-planning-meeting-held,news-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/launch-road-adoption-scheme-held-successfully?lang=en,https://www.pmc.gov.in/en/b/launch-road-adoption-scheme-held-successfully,Yes,launch-road-adoption-scheme-held-successfully,news-detail-page,200,Yes,36030,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/special-workshop-solid-waste-management-department-food-waste-reduction?lang=en,https://www.pmc.gov.in/en/b/special-workshop-solid-waste-management-department-food-waste-reduction,Yes,special-workshop-solid-waste-management-department-food-waste-reduction,news-detail-page,200,Yes,36290,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/deep-clean-drive?lang=en,https://www.pmc.gov.in/en/b/deep-clean-drive,Yes,deep-clean-drive,news-detail-page,200,Yes,35740,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc?lang=en,https://www.pmc.gov.in/en/b/tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,Yes,tree-plantation-festival-and-tree-hospital-van-inauguration-held-pmc,news-detail-page,200,Yes,36260,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/international-biodiversity-day-online-quiz?lang=en,https://www.pmc.gov.in/en/b/international-biodiversity-day-online-quiz,Yes,international-biodiversity-day-online-quiz,news-detail-page,200,Yes,36000,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/reduce-pollution-make-life-beautiful?lang=en,https://www.pmc.gov.in/en/b/reduce-pollution-make-life-beautiful,Yes,reduce-pollution-make-life-beautiful,news-detail-page,200,Yes,35940,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/plastic-free-pune-cleanliness-drive?lang=en,https://www.pmc.gov.in/en/b/plastic-free-pune-cleanliness-drive,Yes,plastic-free-pune-cleanliness-drive,news-detail-page,200,Yes,35930,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/pune-municipal-corporations-e-cart-pilot-initiative-begins?lang=en,https://www.pmc.gov.in/en/b/pune-municipal-corporations-e-cart-pilot-initiative-begins,Yes,pune-municipal-corporations-e-cart-pilot-initiative-begins,news-detail-page,200,Yes,36160,Mapped
+https://webadmin.pmc.gov.in/api/news-detail-page/heritage-yatra-2025-celebration-punes-cultural-legacy?lang=en,https://www.pmc.gov.in/en/b/heritage-yatra-2025-celebration-punes-cultural-legacy,Yes,heritage-yatra-2025-celebration-punes-cultural-legacy,news-detail-page,200,Yes,36110,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/public-information-officers?lang=en,,No,public-information-officers,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/circular?&page_no=1&limit=20&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/circular,Yes,circular,listing-api,200,Yes,35660,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/rti_act?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/rti_act,Yes,rti_act,listing-api,200,Yes,35650,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/reports_and_dpr?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/reports_and_dpr,Yes,reports_and_dpr,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/rti_first_appeal?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/rti_first_appeal,Yes,rti_first_appeal,listing-api,200,Yes,35740,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/citizen_charter?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/citizen_charter,Yes,citizen_charter,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/mmc_act?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/mmc_act,Yes,mmc_act,listing-api,200,Yes,35650,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/committee_decisions?&page_no=1&limit=16&sort_by=&status=&lang=en&vocabulary=name_of_the_committee,https://www.pmc.gov.in/en/b/committee_decisions,Yes,committee_decisions,listing-api,200,Yes,35770,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/public_disclosure?&page_no=1&limit=20&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/public_disclosure,Yes,public_disclosure,listing-api,200,Yes,35750,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/repair-work-various-structurally-audited-bridges-pune-city?lang=en,,No,repair-work-various-structurally-audited-bridges-pune-city,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/road-illumination?lang=en,,No,road-illumination,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/sane-guruji-ambil-odha-colony-parvati-redevelopment-project?lang=en,,No,sane-guruji-ambil-odha-colony-parvati-redevelopment-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/sanjay-gandhi-hospital-bopodi?lang=en,,No,sanjay-gandhi-hospital-bopodi,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/senior-cartoonist-r-k-laxman-art-gallery?lang=en,https://www.pmc.gov.in/en/b/hon-hindu-hruday-samrat-balasaheb-thackeray-cartoonist-art-gallery,Yes,senior-cartoonist-r-k-laxman-art-gallery,project-initiative-detail-page,200,Yes,36240,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/shri-chhatrapati-shivaji-raje-bhosale-cultural-hall-and-art-center?lang=en,https://www.pmc.gov.in/en/b/raje-chhatrapati-shivaji-maharaj-garden,Yes,shri-chhatrapati-shivaji-raje-bhosale-cultural-hall-and-art-center,project-initiative-detail-page,200,Yes,35970,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/sr-no-113-playground-and-sports-complex-warje-pune?lang=en,https://www.pmc.gov.in/en/b/dhanakwadi-sports-ground-and-sports-complex,Yes,sr-no-113-playground-and-sports-complex-warje-pune,project-initiative-detail-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/suncity-flyover-and-bridge-project?lang=en,,No,suncity-flyover-and-bridge-project,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/tribal-learning-womens-hostel-s-no-88-baner?lang=en,,No,tribal-learning-womens-hostel-s-no-88-baner,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/vithhalrao-tupe-theatre-hadapsar?lang=en,https://www.pmc.gov.in/en/b/vithhalrao-tupe-theatre-hadapsar,Yes,vithhalrao-tupe-theatre-hadapsar,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/wanjale-e-learning-school-shivane?lang=en,https://www.pmc.gov.in/en/b/bharat-ratna-dr-p-j-abdul-kalam-e-learning-school-karvenagar,Yes,wanjale-e-learning-school-shivane,project-initiative-detail-page,200,Yes,36180,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/water-purification-parvati?lang=en,,No,water-purification-parvati,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/widening-tarkareshwar-bridge-and-development-t-junction-yerwada?lang=en,https://www.pmc.gov.in/en/b/road-development-and-maintenance,Yes,widening-tarkareshwar-bridge-and-development-t-junction-yerwada,project-initiative-detail-page,200,Yes,35900,Mapped
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/lahuji-vastad-salve-memorial-sangamwadi?lang=en,,No,lahuji-vastad-salve-memorial-sangamwadi,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/late-subhadra-prabhakar-barate-multispeciality-maternity-hospital-warje?lang=en,,No,late-subhadra-prabhakar-barate-multispeciality-maternity-hospital-warje,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/p-m-c-colony-no-8-9-ghorpade-peth?lang=en,,No,p-m-c-colony-no-8-9-ghorpade-peth,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada?lang=en,,No,proposed-memorial-building-krantijyoti-savitribai-phules-first-girls-school-india-bhide-wada,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/project-initiative-detail-page/pu-la-deshpande-kalagram-sinhagad-road?lang=en,,No,pu-la-deshpande-kalagram-sinhagad-road,project-initiative-detail-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/accounts?lang=en,,No,accounts,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/ce-project?lang=en,,No,ce-project,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/disaster?lang=en,https://www.pmc.gov.in/en/d/disaster,Yes,disaster,basic-page,200,Yes,36804,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/drainage?lang=en,,No,drainage,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/encroachment?lang=en,,No,encroachment,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/environment?lang=en,,No,environment,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/fire?lang=en,,No,fire,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/garden?lang=en,,No,garden,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/it?lang=en,,No,it,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/labour-welfare?lang=en,,No,labour-welfare,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/secretary?lang=en,,No,secretary,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/pmay?lang=en,,No,pmay,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/secondary?lang=en,,No,secondary,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/skysign?lang=en,,No,skysign,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/social-welfare?lang=en,,No,social-welfare,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/solid-waste-management?lang=en,https://www.pmc.gov.in/en/b/special-workshop-solid-waste-management-department-food-waste-reduction,Yes,solid-waste-management,basic-page,200,Yes,36290,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/tree?lang=en,,No,tree,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/water?lang=en,,No,water,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/organizational-structure?lang=en,,No,organizational-structure,basic-page,,No,0,No Match
+https://webadmin.pmc.gov.in/api/ward/ward_offices?zone=&lang=en,https://www.pmc.gov.in/en/b/ward_offices,Yes,ward_offices,ward,200,Yes,35700,Mapped
+https://webadmin.pmc.gov.in/api/zone-officer-data/zone_officers?lang=en,https://www.pmc.gov.in/en/b/zone_officers,Yes,zone_officers,other,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/recruitment?&page_no=1&limit=20&sort_by=undefined&status=&lang=en&vocabulary=department,https://www.pmc.gov.in/en/b/recruitment,Yes,recruitment,listing-api,200,Yes,35690,Mapped
+https://webadmin.pmc.gov.in/api/budgets?order=desc&lang=en,,No,,budgets,,No,0,No Match
+https://webadmin.pmc.gov.in/api/basic-page/maharashtra-right-service-act?lang=en,https://www.pmc.gov.in/en/b/maharashtra-right-service-act,Yes,maharashtra-right-service-act,basic-page,200,Yes,35870,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/pmc_officer?&page_no=undefined&limit=1&sort_by=undefined&status=undefined&lang=en,,No,pmc_officer,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/paragraph/department_summary?page_no=1&title=&limit=1000&department=&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/ward/ward_offices?zone=&lang=en,https://www.pmc.gov.in/en/b/ward_offices,Yes,ward_offices,ward,200,Yes,35700,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/swachh-survekshan-2025-deep-cleaning-drive?lang=en,https://www.pmc.gov.in/en/b/pune-shines-swachh-survekshan-2024-rankings,Yes,swachh-survekshan-2025-deep-cleaning-drive,basic-page,200,Yes,36010,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/current-status-dams-pune-region-2025?lang=en,https://www.pmc.gov.in/en/b/current-status,Yes,current-status-dams-pune-region-2025,basic-page,200,Yes,35720,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/blood-bank?lang=en,https://www.pmc.gov.in/en/b/blood-bank,Yes,blood-bank,basic-page,200,Yes,35680,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/precaution-and-guidelines?lang=en,https://www.pmc.gov.in/en/b/precaution-and-guidelines,Yes,precaution-and-guidelines,basic-page,200,Yes,36002,Mapped
+https://webadmin.pmc.gov.in/api/basic-page/ambulance?lang=en,https://www.pmc.gov.in/en/b/ambulance,Yes,ambulance,basic-page,200,Yes,35670,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=1&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/fire_brigade_stations?&page_no=1&limit=12&sort_by=&status=&lang=en,https://www.pmc.gov.in/en/b/fire_brigade_stations,Yes,fire_brigade_stations,listing-api,200,Yes,35790,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=1&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=2&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=3&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=4&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=5&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=6&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=7&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=8&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=9&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/hospital/pmc_hospitals?hospital_category=&page=10&limit=8&hospital_name=&sort_by=undefined&lang=en,https://www.pmc.gov.in/en/b/pmc_hospitals,Yes,pmc_hospitals,hospital,200,Yes,35710,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=bhavan&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=building-development&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=census&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=cultural&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=election&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=electrical&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=estate-management&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=evcell&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=health&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=heritage&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=local-body-tax&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=vehicle-depo&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=primary&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=road&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=slum&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=social-development&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=sports&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/summary/department_summary?department=ptax&lang=en,https://www.pmc.gov.in/en/b/department_summary,Yes,department_summary,summary,200,Yes,35760,Mapped
+https://webadmin.pmc.gov.in/api/menu-data/pmc-services-citizen?lang=en,https://www.pmc.gov.in/en/b/pmc-services-citizen,Yes,pmc-services-citizen,menu-data,200,Yes,35780,Mapped
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=Building%20Development&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+"https://webadmin.pmc.gov.in/api/listing-api/online_services?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&department=others&service_type=resident,business&order=asc",https://www.pmc.gov.in/en/b/online_services,Yes,online_services,listing-api,200,Yes,35730,Mapped
+https://webadmin.pmc.gov.in/api/listing-api/department_useful_links?page_no=1&limit=100&order=asc&lang=en&slug=building-development&vocabulary=department,,No,department_useful_links,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/department_useful_links?page_no=1&limit=100&order=asc&lang=en&slug=building-development&vocabulary=department,,No,department_useful_links,listing-api,,No,0,No Match
+https://webadmin.pmc.gov.in/api/listing-api/disaster_management?&page_no=1&limit=1000&sort_by=undefined&status=undefined&lang=en&order=asc,https://www.pmc.gov.in/en/d/disaster,Yes,disaster_management,listing-api,200,Yes,36804,Mapped
